@@ -99,14 +99,19 @@ jobs:
             cp -r "/work/aur/$pkg" "/work/src/$pkg"
             cd "/work/src/$pkg"
             makepkg -s --noconfirm --nocheck --skippgpcheck
-            # Ship only the files makepkg names, and only under this directory's name and version
+            # Ship only package outputs declared for this base; debug packages are build internals.
+            allowed=$(makepkg --printsrcinfo | awk -F' = ' '/^[[:space:]]*pkgname = / {print $2}')
             files=$(makepkg --packagelist)
             for f in $files; do
-              case "$(basename "$f")" in
-                "$pkg-$full-"*) cp "$f" /work/new/ ;;
-                "$pkg-debug-$full-"*) ;;
-                *) echo "unexpected package file: $f" >&2; exit 1 ;;
-              esac
+              name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
+              if grep -Fqx "$name" <<< "$allowed"; then
+                cp "$f" /work/new/
+              elif [[ "$name" == "$pkg-debug" ]]; then
+                :
+              else
+                echo "unexpected package file: $f (pkgname=$name)" >&2
+                exit 1
+              fi
             done
           done < /work/build-list
           EOS
@@ -125,7 +130,7 @@ jobs:
 
   publish:
     needs: build
-    if: needs.build.outputs.changed != ''
+    if: always() && needs.build.result == 'success' && (needs.build.outputs.changed != '' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     container:
       image: archlinux:base-devel
@@ -143,6 +148,7 @@ jobs:
           install -d /work/new /work/db
 
       - name: Download packages
+        if: needs.build.outputs.changed != ''
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: new-packages
@@ -161,17 +167,42 @@ jobs:
           while read -r url; do curl -fsSLO "$url"; done <<< "$urls"
           [[ $(ls *.pkg.tar.zst | wc -l) -eq $(wc -l <<< "$urls") ]] \
             || { echo "downloaded package count does not match release assets" >&2; exit 1; }
-          cp /work/new/*.pkg.tar.zst .
-          # Drop packages no longer vendored in this repo
+          if compgen -G '/work/new/*.pkg.tar.zst' > /dev/null; then
+            cp /work/new/*.pkg.tar.zst .
+          fi
+          # Drop packages no longer vendored in this repo, including split package outputs
           for f in *.pkg.tar.zst; do
             name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
-            [[ -d "$GITHUB_WORKSPACE/aurpkgbuilds/$name" ]] || rm -f "$f"
+            found=false
+            for dir in "$GITHUB_WORKSPACE"/aurpkgbuilds/*/; do
+              base=$(basename "$dir")
+              if [[ "$base" == "$name" ]] || grep -q "^[[:space:]]*pkgname = $name$" "$dir/.SRCINFO" 2>/dev/null; then
+                found=true
+                break
+              fi
+            done
+            [[ "$found" == true ]] || rm -f "$f"
           done
           repo-add -R arch-packages.db.tar.gz *.pkg.tar.zst
           # repo-add leaves .db/.files as symlinks; publish real copies instead
           rm -f arch-packages.db arch-packages.files
           cp arch-packages.db.tar.gz arch-packages.db
           cp arch-packages.files.tar.gz arch-packages.files
+
+      - name: Prepare release files
+        id: release-files
+        run: |
+          files='/work/db/arch-packages.db
+/work/db/arch-packages.db.tar.gz
+/work/db/arch-packages.files
+/work/db/arch-packages.files.tar.gz'
+          if [[ "${{ needs.build.outputs.changed }}" != '' ]]; then
+            files="$files
+/work/new/*.pkg.tar.zst"
+          fi
+          echo "files<<EOF" >> "$GITHUB_OUTPUT"
+          echo "$files" >> "$GITHUB_OUTPUT"
+          echo "EOF" >> "$GITHUB_OUTPUT"
 
       - name: Publish release
         uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
@@ -181,9 +212,4 @@ jobs:
           body: Auto-built from current AUR recipes with local overlays.
           overwrite_files: true
           fail_on_unmatched_files: true
-          files: |
-            /work/new/*.pkg.tar.zst
-            /work/db/arch-packages.db
-            /work/db/arch-packages.db.tar.gz
-            /work/db/arch-packages.files
-            /work/db/arch-packages.files.tar.gz
+          files: ${{ steps.release-files.outputs.files }}
