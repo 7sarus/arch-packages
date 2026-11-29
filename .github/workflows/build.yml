@@ -130,7 +130,7 @@ jobs:
 
   publish:
     needs: build
-    if: always() && needs.build.result == 'success' && (needs.build.outputs.changed != '' || github.event_name == 'workflow_dispatch')
+    if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
     container:
       image: archlinux:base-devel
