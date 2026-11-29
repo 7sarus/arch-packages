@@ -189,6 +189,33 @@ jobs:
           cp arch-packages.db.tar.gz arch-packages.db
           cp arch-packages.files.tar.gz arch-packages.files
 
+      - name: Verify package database
+        run: |
+          set -euo pipefail
+          cd /work/db
+
+          db_extract=$(mktemp -d)
+          bsdtar -xf arch-packages.db.tar.gz -C "$db_extract"
+          db_names=$(find "$db_extract" -mindepth 2 -name desc -type f -exec awk '/^%NAME%/{getline; print; exit}' {} \;)
+
+          missing=()
+          for info in "$GITHUB_WORKSPACE"/aurpkgbuilds/*/.SRCINFO; do
+            while read -r name; do
+              found_file=false
+              for f in *.pkg.tar.zst; do
+                pkgname=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
+                [[ "$pkgname" == "$name" ]] && found_file=true
+              done
+              [[ "$found_file" == true ]] || missing+=("$name (package file)")
+              grep -Fqx "$name" <<< "$db_names" || missing+=("$name (database entry)")
+            done < <(awk -F' = ' '/^[[:space:]]*pkgname = / {print $2}' "$info")
+          done
+
+          if (( ${#missing[@]} > 0 )); then
+            printf 'missing targeted packages in database: %s\n' "${missing[*]}" >&2
+            exit 1
+          fi
+
       - name: Prepare release files
         id: release-files
         run: |
