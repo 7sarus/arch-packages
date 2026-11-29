@@ -50,6 +50,23 @@ If the package is already installed from the AUR, remove it first with
 `sudo pacman -Rns <pkgname>`. Your user data in `~` is not touched, and the
 install that follows comes from this repo.
 
+## CI history
+
+Last 10 workflow runs:
+
+| Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
+| --- | --- | --- | --- | --- | --- |
+| [#33](https://github.com/7sarus/arch-packages/actions/runs/46258588930) | 2026-11-29 11:42 | 2026-11-29 17:12 | push | ✅ success | `6140d96` Add ghost-downloader-bin package |
+| [#32](https://github.com/7sarus/arch-packages/actions/runs/46244437068) | 2026-11-29 08:49 | 2026-11-29 14:19 | schedule | ✅ success | `0529cef` |
+| [#31](https://github.com/7sarus/arch-packages/actions/runs/46210308319) | 2026-11-29 01:15 | 2026-11-29 06:45 | schedule | ✅ success | `0529cef` |
+| [#30](https://github.com/7sarus/arch-packages/actions/runs/46184211623) | 2026-11-28 20:01 | 2026-11-29 01:31 | schedule | ✅ success | `0529cef` |
+| [#29](https://github.com/7sarus/arch-packages/actions/runs/46141269768) | 2026-11-28 11:44 | 2026-11-28 17:14 | schedule | ✅ success | `0529cef` |
+| [#28](https://github.com/7sarus/arch-packages/actions/runs/46130968516) | 2026-11-28 09:32 | 2026-11-28 15:02 | push | ✅ success | `0529cef` fix: derive package metadata from AUR recipes |
+| [#27](https://github.com/7sarus/arch-packages/actions/runs/46130740983) | 2026-11-28 09:30 | 2026-11-28 15:00 | push | ❌ failure | `b9d08f0` fix: normalize AUR metadata before comparison |
+| [#26](https://github.com/7sarus/arch-packages/actions/runs/46130541741) | 2026-11-28 09:27 | 2026-11-28 14:57 | push | ❌ failure | `90c8a9b` build: sync current AUR recipes in scheduled workflow |
+| [#25](https://github.com/7sarus/arch-packages/actions/runs/46099230235) | 2026-11-28 02:40 | 2026-11-28 08:10 | schedule | ✅ success | `32844f4` |
+| [#24](https://github.com/7sarus/arch-packages/actions/runs/46060201038) | 2026-11-27 19:56 | 2026-11-28 01:26 | schedule | ✅ success | `32844f4` |
+
 ## Package updates
 
 Each run fetches the current AUR recipe and publishes any version not already
