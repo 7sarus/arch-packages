@@ -219,17 +219,19 @@ jobs:
       - name: Prepare release files
         id: release-files
         run: |
-          files='/work/db/arch-packages.db
-/work/db/arch-packages.db.tar.gz
-/work/db/arch-packages.files
-/work/db/arch-packages.files.tar.gz'
+          cat > /work/release-files <<'EOF'
+          /work/db/arch-packages.db
+          /work/db/arch-packages.db.tar.gz
+          /work/db/arch-packages.files
+          /work/db/arch-packages.files.tar.gz
+          EOF
           if [[ "${{ needs.build.outputs.changed }}" != '' ]]; then
-            files="$files
-/work/new/*.pkg.tar.zst"
+            printf '%s\n' '/work/new/*.pkg.tar.zst' >> /work/release-files
           fi
-          echo "files<<EOF" >> "$GITHUB_OUTPUT"
-          echo "$files" >> "$GITHUB_OUTPUT"
-          echo "EOF" >> "$GITHUB_OUTPUT"
+          sed -i 's/^          //' /work/release-files
+          echo 'files<<EOF' >> "$GITHUB_OUTPUT"
+          cat /work/release-files >> "$GITHUB_OUTPUT"
+          echo 'EOF' >> "$GITHUB_OUTPUT"
 
       - name: Publish release
         uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
