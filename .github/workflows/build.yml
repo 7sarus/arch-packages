@@ -144,7 +144,7 @@ jobs:
 
       - name: Prepare publisher
         run: |
-          pacman -Syu --noconfirm --needed curl jq
+          pacman -Syu --noconfirm --needed curl jq git python
           install -d /work/new /work/db
 
       - name: Download packages
@@ -232,6 +232,28 @@ jobs:
           echo 'files<<EOF' >> "$GITHUB_OUTPUT"
           cat /work/release-files >> "$GITHUB_OUTPUT"
           echo 'EOF' >> "$GITHUB_OUTPUT"
+
+      - name: Update README
+        env:
+          RUN_ID: ${{ github.run_id }}
+          RUN_NUMBER: ${{ github.run_number }}
+          REPO: ${{ github.repository }}
+          TRIGGER: ${{ github.event_name }}
+          COMMIT_SHA: ${{ github.sha }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python scripts/update-readme.py
+          if git diff --quiet -- README.md; then
+            echo "README unchanged"
+          else
+            git add README.md
+            git commit -m "docs: update README [skip ci]"
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
+          fi
 
       - name: Publish release
         uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
