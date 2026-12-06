@@ -11,6 +11,7 @@ in the `packages` release.
 | `ai-usagebar-bin` | 1.53.0-1 | [ai-usagebar releases](https://github.com/akitaonrails/ai-usagebar/releases) | akitaonrails | 2026-11-22 |
 | `anydesk-bin` | 8.1.1-2 | [https://anydesk.com](https://anydesk.com) | Nico | 2026-12-04 |
 | `betterbird-bin` | 153.7.0esr-1 | [betterbird.eu downloads](https://www.betterbird.eu/downloads/) | Posi | 2026-11-11 |
+| `equibop-bin` | 3.3.6-1 | [https://github.com/Equicord/Equibop](https://github.com/Equicord/Equibop) | creations | 2026-12-06 |
 | `figcraft-bin` | 0.18.1-1 | [figcraft releases](https://github.com/storytold/figcraft/releases) | elonux | 2026-11-12 |
 | `frida-server-android-bin` | 17.27.4-1 | [frida releases](https://github.com/frida/frida/releases) | lapsus | 2026-11-21 |
 | `ghost-downloader-bin` | 4.6.1-1 | [Ghost Downloader releases](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases) | zxp19821005 | 2026-11-27 |
@@ -23,6 +24,7 @@ in the `packages` release.
 | `rstudio-desktop-bin` | 2026.11.0.203-1 | [RStudio download](https://download1.rstudio.org/electron/jammy/amd64/) | cbrnr | 2026-11-13 |
 | `telegram-desktop-bin` | 7.4.6-1 | [tdesktop releases](https://github.com/telegramdesktop/tdesktop/releases) | debendraoli | 2026-11-24 |
 | `vectorcraft-bin` | 0.24.1-1 | [vectorcraft releases](https://github.com/storytold/vectorcraft/releases) | modinfo | 2026-11-12 |
+| `ventoy-bin` | 1.1.19-1 | [http://www.ventoy.net](http://www.ventoy.net) | DuckSoft | 2026-12-06 |
 | `zotero-bin` | 10.0.8-2 | [zotero.org download](https://www.zotero.org/download) | juanmah | 2026-11-14 |
 
 The checked-in recipes are AUR snapshots; the table versions and maintainer
@@ -59,6 +61,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#78](https://github.com/7sarus/arch-packages/actions/runs/47646232158) | 2026-12-06 12:00 | 2026-12-06 17:30 | push | ✅ success | `d290760` fix(ci): mark repo as safe directory in publish job |
 | [#33](https://github.com/7sarus/arch-packages/actions/runs/46258588930) | 2026-11-29 11:42 | 2026-11-29 17:12 | push | ✅ success | `6140d96` Add ghost-downloader-bin package |
 | [#32](https://github.com/7sarus/arch-packages/actions/runs/46244437068) | 2026-11-29 08:49 | 2026-11-29 14:19 | schedule | ✅ success | `0529cef` |
 | [#31](https://github.com/7sarus/arch-packages/actions/runs/46210308319) | 2026-11-29 01:15 | 2026-11-29 06:45 | schedule | ✅ success | `0529cef` |
@@ -68,7 +71,6 @@ Last 10 workflow runs:
 | [#27](https://github.com/7sarus/arch-packages/actions/runs/46130740983) | 2026-11-28 09:30 | 2026-11-28 15:00 | push | ❌ failure | `b9d08f0` fix: normalize AUR metadata before comparison |
 | [#26](https://github.com/7sarus/arch-packages/actions/runs/46130541741) | 2026-11-28 09:27 | 2026-11-28 14:57 | push | ❌ failure | `90c8a9b` build: sync current AUR recipes in scheduled workflow |
 | [#25](https://github.com/7sarus/arch-packages/actions/runs/46099230235) | 2026-11-28 02:40 | 2026-11-28 08:10 | schedule | ✅ success | `32844f4` |
-| [#24](https://github.com/7sarus/arch-packages/actions/runs/46060201038) | 2026-11-27 19:56 | 2026-11-28 01:26 | schedule | ✅ success | `32844f4` |
 
 ## Package updates
 
