@@ -245,6 +245,9 @@ jobs:
         run: |
           set -euo pipefail
           cd /__w/arch-packages/arch-packages
+          echo "PWD=$(pwd)"
+          ls -la
+          git rev-parse --is-inside-work-tree || echo "not a work tree"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           python scripts/update-readme.py
