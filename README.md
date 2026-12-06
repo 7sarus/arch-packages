@@ -61,6 +61,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#80](https://github.com/7sarus/arch-packages/actions/runs/47706749060) | 2026-12-06 22:00 | 2026-12-07 03:30 | schedule | ✅ success | `f35e594` docs: update README [skip ci] |
 | [#79](https://github.com/7sarus/arch-packages/actions/runs/47655493839) | 2026-12-06 13:36 | 2026-12-06 19:06 | schedule | ✅ success | `8963295` docs: update README [skip ci] |
 | [#78](https://github.com/7sarus/arch-packages/actions/runs/47646232158) | 2026-12-06 12:00 | 2026-12-06 17:30 | push | ✅ success | `d290760` fix(ci): mark repo as safe directory in publish job |
 | [#33](https://github.com/7sarus/arch-packages/actions/runs/46258588930) | 2026-11-29 11:42 | 2026-11-29 17:12 | push | ✅ success | `6140d96` Add ghost-downloader-bin package |
@@ -70,7 +71,6 @@ Last 10 workflow runs:
 | [#29](https://github.com/7sarus/arch-packages/actions/runs/46141269768) | 2026-11-28 11:44 | 2026-11-28 17:14 | schedule | ✅ success | `0529cef` |
 | [#28](https://github.com/7sarus/arch-packages/actions/runs/46130968516) | 2026-11-28 09:32 | 2026-11-28 15:02 | push | ✅ success | `0529cef` fix: derive package metadata from AUR recipes |
 | [#27](https://github.com/7sarus/arch-packages/actions/runs/46130740983) | 2026-11-28 09:30 | 2026-11-28 15:00 | push | ❌ failure | `b9d08f0` fix: normalize AUR metadata before comparison |
-| [#26](https://github.com/7sarus/arch-packages/actions/runs/46130541741) | 2026-11-28 09:27 | 2026-11-28 14:57 | push | ❌ failure | `90c8a9b` build: sync current AUR recipes in scheduled workflow |
 
 ## Package updates
 
