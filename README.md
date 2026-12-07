@@ -61,6 +61,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#82](https://github.com/7sarus/arch-packages/actions/runs/47853922910) | 2026-12-07 15:32 | 2026-12-07 21:02 | schedule | ✅ success | `0378031` docs: update README [skip ci] |
 | [#81](https://github.com/7sarus/arch-packages/actions/runs/47742970450) | 2026-12-07 03:37 | 2026-12-07 09:07 | schedule | ✅ success | `8352375` docs: update README [skip ci] |
 | [#80](https://github.com/7sarus/arch-packages/actions/runs/47706749060) | 2026-12-06 22:00 | 2026-12-07 03:30 | schedule | ✅ success | `f35e594` docs: update README [skip ci] |
 | [#79](https://github.com/7sarus/arch-packages/actions/runs/47655493839) | 2026-12-06 13:36 | 2026-12-06 19:06 | schedule | ✅ success | `8963295` docs: update README [skip ci] |
@@ -70,7 +71,6 @@ Last 10 workflow runs:
 | [#31](https://github.com/7sarus/arch-packages/actions/runs/46210308319) | 2026-11-29 01:15 | 2026-11-29 06:45 | schedule | ✅ success | `0529cef` |
 | [#30](https://github.com/7sarus/arch-packages/actions/runs/46184211623) | 2026-11-28 20:01 | 2026-11-29 01:31 | schedule | ✅ success | `0529cef` |
 | [#29](https://github.com/7sarus/arch-packages/actions/runs/46141269768) | 2026-11-28 11:44 | 2026-11-28 17:14 | schedule | ✅ success | `0529cef` |
-| [#28](https://github.com/7sarus/arch-packages/actions/runs/46130968516) | 2026-11-28 09:32 | 2026-11-28 15:02 | push | ✅ success | `0529cef` fix: derive package metadata from AUR recipes |
 
 ## Package updates
 
