@@ -61,6 +61,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#86](https://github.com/7sarus/arch-packages/actions/runs/48353655327) | 2026-12-09 16:55 | 2026-12-09 22:25 | schedule | ✅ success | `f7d64cf` docs: update README [skip ci] |
 | [#85](https://github.com/7sarus/arch-packages/actions/runs/48214719984) | 2026-12-09 02:47 | 2026-12-09 08:17 | schedule | ✅ success | `aaf10f8` docs: update README [skip ci] |
 | [#84](https://github.com/7sarus/arch-packages/actions/runs/48109841465) | 2026-12-08 16:55 | 2026-12-08 22:25 | schedule | ✅ success | `5efbb7a` docs: update README [skip ci] |
 | [#83](https://github.com/7sarus/arch-packages/actions/runs/47991265643) | 2026-12-08 05:08 | 2026-12-08 10:38 | schedule | ✅ success | `0a19def` docs: update README [skip ci] |
@@ -70,7 +71,6 @@ Last 10 workflow runs:
 | [#79](https://github.com/7sarus/arch-packages/actions/runs/47655493839) | 2026-12-06 13:36 | 2026-12-06 19:06 | schedule | ✅ success | `8963295` docs: update README [skip ci] |
 | [#78](https://github.com/7sarus/arch-packages/actions/runs/47646232158) | 2026-12-06 12:00 | 2026-12-06 17:30 | push | ✅ success | `d290760` fix(ci): mark repo as safe directory in publish job |
 | [#33](https://github.com/7sarus/arch-packages/actions/runs/46258588930) | 2026-11-29 11:42 | 2026-11-29 17:12 | push | ✅ success | `6140d96` Add ghost-downloader-bin package |
-| [#32](https://github.com/7sarus/arch-packages/actions/runs/46244437068) | 2026-11-29 08:49 | 2026-11-29 14:19 | schedule | ✅ success | `0529cef` |
 
 ## Package updates
 
