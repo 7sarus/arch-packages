@@ -63,6 +63,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#98](https://github.com/7sarus/arch-packages/actions/runs/49749599938) | 2026-12-16 08:11 | 2026-12-16 13:41 | schedule | ✅ success | `8e05ac4` docs: update README [skip ci] |
 | [#97](https://github.com/7sarus/arch-packages/actions/runs/49596634373) | 2026-12-15 17:09 | 2026-12-15 22:39 | push | ✅ success | `23b4edf` Serialize package publishing |
 | [#95](https://github.com/7sarus/arch-packages/actions/runs/49510543656) | 2026-12-15 09:48 | 2026-12-15 15:18 | push | ✅ success | `6297e27` Add mprisence and GNOME network displays |
 | [#94](https://github.com/7sarus/arch-packages/actions/runs/49411647266) | 2026-12-14 22:50 | 2026-12-15 04:20 | schedule | ✅ success | `52c1bbb` docs: update README [skip ci] |
@@ -72,7 +73,6 @@ Last 10 workflow runs:
 | [#90](https://github.com/7sarus/arch-packages/actions/runs/48948653785) | 2026-12-12 07:51 | 2026-12-12 13:21 | schedule | ✅ success | `6799a8f` docs: update README [skip ci] |
 | [#89](https://github.com/7sarus/arch-packages/actions/runs/48811337226) | 2026-12-11 15:20 | 2026-12-11 20:50 | schedule | ✅ success | `2a5e761` docs: update README [skip ci] |
 | [#88](https://github.com/7sarus/arch-packages/actions/runs/48679638695) | 2026-12-11 00:20 | 2026-12-11 05:50 | schedule | ✅ success | `b09e876` docs: update README [skip ci] |
-| [#87](https://github.com/7sarus/arch-packages/actions/runs/48491074873) | 2026-12-10 07:01 | 2026-12-10 12:31 | schedule | ✅ success | `cf1290d` docs: update README [skip ci] |
 
 ## Package updates
 
