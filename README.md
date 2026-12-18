@@ -64,6 +64,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#108](https://github.com/7sarus/arch-packages/actions/runs/50357077793) | 2026-12-18 18:18 | 2026-12-18 23:48 | schedule | ✅ success | `c4a30ea` docs: update README [skip ci] |
 | [#107](https://github.com/7sarus/arch-packages/actions/runs/50298691285) | 2026-12-18 12:58 | 2026-12-18 18:28 | schedule | ✅ success | `db55764` docs: update README [skip ci] |
 | [#106](https://github.com/7sarus/arch-packages/actions/runs/50232186791) | 2026-12-18 05:33 | 2026-12-18 11:03 | schedule | ✅ success | `3b7e842` docs: update README [skip ci] |
 | [#105](https://github.com/7sarus/arch-packages/actions/runs/50223017065) | 2026-12-18 04:23 | 2026-12-18 09:53 | push | ✅ success | `68d8508` feat: add pandoc-bin |
@@ -73,7 +74,6 @@ Last 10 workflow runs:
 | [#101](https://github.com/7sarus/arch-packages/actions/runs/49999698252) | 2026-12-17 07:26 | 2026-12-17 12:56 | schedule | ✅ success | `9a61f58` docs: update README [skip ci] |
 | [#100](https://github.com/7sarus/arch-packages/actions/runs/49946139968) | 2026-12-17 01:05 | 2026-12-17 06:35 | schedule | ✅ success | `b1dfa86` docs: update README [skip ci] |
 | [#99](https://github.com/7sarus/arch-packages/actions/runs/49878200672) | 2026-12-16 19:02 | 2026-12-17 00:32 | schedule | ✅ success | `8cc4e7f` docs: update README [skip ci] |
-| [#98](https://github.com/7sarus/arch-packages/actions/runs/49749599938) | 2026-12-16 08:11 | 2026-12-16 13:41 | schedule | ✅ success | `8e05ac4` docs: update README [skip ci] |
 
 ## Package updates
 
