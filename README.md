@@ -23,6 +23,7 @@ in the `packages` release.
 | `mullvad-vpn-bin` | 2026.6-1 | [Mullvad VPN releases](https://github.com/mullvad/mullvadvpn-app/releases) | yochananmarqos | 2026-11-28 |
 | `mullvad-vpn-daemon-bin` | 2026.6-1 | [Mullvad VPN releases](https://github.com/mullvad/mullvadvpn-app/releases) | yochananmarqos | 2026-11-28 |
 | `nuvio-desktop-bin` | 0.1.38alpha-1 | [NuvioDesktop releases](https://github.com/NuvioMedia/NuvioDesktop/releases) | glorious-yellow | 2026-11-19 |
+| `pandoc-bin` | 3.15-1 | [https://pandoc.org](https://pandoc.org) | TBD | 2026-12-18 |
 | `rstudio-desktop-bin` | 2026.11.0.203-1 | [RStudio download](https://download1.rstudio.org/electron/jammy/amd64/) | cbrnr | 2026-11-13 |
 | `telegram-desktop-bin` | 7.4.6-1 | [tdesktop releases](https://github.com/telegramdesktop/tdesktop/releases) | debendraoli | 2026-11-24 |
 | `vectorcraft-bin` | 0.24.1-1 | [vectorcraft releases](https://github.com/storytold/vectorcraft/releases) | modinfo | 2026-11-12 |
@@ -63,6 +64,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#105](https://github.com/7sarus/arch-packages/actions/runs/50223017065) | 2026-12-18 04:23 | 2026-12-18 09:53 | push | ✅ success | `68d8508` feat: add pandoc-bin |
 | [#104](https://github.com/7sarus/arch-packages/actions/runs/50185083572) | 2026-12-17 23:49 | 2026-12-18 05:19 | schedule | ✅ success | `f01a23f` docs: update README [skip ci] |
 | [#103](https://github.com/7sarus/arch-packages/actions/runs/50141788790) | 2026-12-17 19:52 | 2026-12-18 01:22 | schedule | ✅ success | `9ea662e` docs: update README [skip ci] |
 | [#102](https://github.com/7sarus/arch-packages/actions/runs/50083940304) | 2026-12-17 15:13 | 2026-12-17 20:43 | schedule | ✅ success | `7350790` docs: update README [skip ci] |
@@ -72,7 +74,6 @@ Last 10 workflow runs:
 | [#98](https://github.com/7sarus/arch-packages/actions/runs/49749599938) | 2026-12-16 08:11 | 2026-12-16 13:41 | schedule | ✅ success | `8e05ac4` docs: update README [skip ci] |
 | [#97](https://github.com/7sarus/arch-packages/actions/runs/49596634373) | 2026-12-15 17:09 | 2026-12-15 22:39 | push | ✅ success | `23b4edf` Serialize package publishing |
 | [#95](https://github.com/7sarus/arch-packages/actions/runs/49510543656) | 2026-12-15 09:48 | 2026-12-15 15:18 | push | ✅ success | `6297e27` Add mprisence and GNOME network displays |
-| [#94](https://github.com/7sarus/arch-packages/actions/runs/49411647266) | 2026-12-14 22:50 | 2026-12-15 04:20 | schedule | ✅ success | `52c1bbb` docs: update README [skip ci] |
 
 ## Package updates
 
