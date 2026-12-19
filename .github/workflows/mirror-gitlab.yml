@@ -6,6 +6,8 @@ on:
       - '**'
     tags:
       - '**'
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -21,7 +23,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - name: Mirror all refs to GitLab
+      - name: Mirror git refs to GitLab
         run: |
           set -euo pipefail
           git remote add gitlab "git@gitlab.com:seventytwoo/arch-packages.git"
@@ -31,3 +33,39 @@ jobs:
           ssh-add - <<< '${{ secrets.GITLAB_MIRROR_SSH_PRIVATE_KEY }}'
           git push gitlab main
           git push gitlab --tags
+
+  release:
+    if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Upload GitHub release assets to GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_MIRROR_TOKEN }}
+        run: |
+          set -euo pipefail
+          api='https://gitlab.com/api/v4/projects/seventytwoo%2Farch-packages'
+          tag='packages'
+
+          curl -fsSL -H "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+            "$api/repository/tags/$tag" >/dev/null 2>&1 || \
+            curl -fsSL -X POST -H "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+              --data-urlencode "tag_name=$tag" --data-urlencode "ref=main" \
+              "$api/repository/tags"
+
+          curl -fsSL -H "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+            "$api/releases/$tag" >/dev/null 2>&1 || \
+            curl -fsSL -X POST -H "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+              --data-urlencode "name=packages" --data-urlencode "tag_name=$tag" \
+              --data-urlencode 'description=Arch package repository assets' \
+              "$api/releases"
+
+          gh_api="https://api.github.com/repos/${{ github.repository }}/releases/tags/$tag"
+          curl -fsSL -H "Authorization: Bearer ${{ github.token }}" "$gh_api" \
+            | jq -r '.assets[] | [.name,.browser_download_url] | @tsv' \
+            | while IFS=$'\t' read -r name url; do
+                curl -fsSL -H "Authorization: Bearer ${{ github.token }}" -o "$name" "$url"
+                curl -fsSL --fail -X POST -H "PRIVATE-TOKEN: $GITLAB_TOKEN" \
+                  --form "file=@$name" "$api/uploads" >/dev/null
+              done
