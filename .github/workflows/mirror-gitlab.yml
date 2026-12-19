@@ -29,4 +29,5 @@ jobs:
           ssh-keyscan -H gitlab.com >> ~/.ssh/known_hosts
           eval "$(ssh-agent -s)"
           ssh-add - <<< '${{ secrets.GITLAB_MIRROR_SSH_PRIVATE_KEY }}'
-          git push --mirror gitlab
+          git push gitlab main
+          git push gitlab --tags
