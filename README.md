@@ -11,6 +11,7 @@ in the `packages` release.
 | `ai-usagebar-bin` | 1.53.0-1 | [ai-usagebar releases](https://github.com/akitaonrails/ai-usagebar/releases) | akitaonrails | 2026-11-22 |
 | `anydesk-bin` | 8.1.1-2 | [https://anydesk.com](https://anydesk.com) | Nico | 2026-12-04 |
 | `betterbird-bin` | 153.7.0esr-1 | [betterbird.eu downloads](https://www.betterbird.eu/downloads/) | Posi | 2026-11-11 |
+| `claude-code` | 2.1.355-1 | [https://github.com/anthropics/claude-code](https://github.com/anthropics/claude-code) | Christopher Cooper | 2026-12-22 |
 | `equibop-bin` | 3.3.6-1 | [https://github.com/Equicord/Equibop](https://github.com/Equicord/Equibop) | creations | 2026-12-06 |
 | `figcraft-bin` | 0.18.1-1 | [figcraft releases](https://github.com/storytold/figcraft/releases) | elonux | 2026-11-12 |
 | `frida-server-android-bin` | 17.27.4-1 | [frida releases](https://github.com/frida/frida/releases) | lapsus | 2026-11-21 |
@@ -28,6 +29,7 @@ in the `packages` release.
 | `telegram-desktop-bin` | 7.4.6-1 | [tdesktop releases](https://github.com/telegramdesktop/tdesktop/releases) | debendraoli | 2026-11-24 |
 | `vectorcraft-bin` | 0.24.1-1 | [vectorcraft releases](https://github.com/storytold/vectorcraft/releases) | modinfo | 2026-11-12 |
 | `ventoy-bin` | 1.1.19-1 | [http://www.ventoy.net](http://www.ventoy.net) | DuckSoft | 2026-12-06 |
+| `yay` | 13.1.1-1 | [https://github.com/Jguer/yay](https://github.com/Jguer/yay) | Jguer | 2026-12-22 |
 | `zotero-bin` | 10.0.8-2 | [zotero.org download](https://www.zotero.org/download) | juanmah | 2026-11-14 |
 
 The checked-in recipes are AUR snapshots; the table versions and maintainer
@@ -64,6 +66,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#125](https://github.com/7sarus/arch-packages/actions/runs/51025745667) | 2026-12-22 09:54 | 2026-12-22 15:24 | push | ✅ success | `c00a975` feat: add claude-code and yay |
 | [#124](https://github.com/7sarus/arch-packages/actions/runs/51016121378) | 2026-12-22 09:06 | 2026-12-22 14:36 | schedule | ✅ success | `930e087` docs: update README [skip ci] |
 | [#123](https://github.com/7sarus/arch-packages/actions/runs/50944729553) | 2026-12-22 01:37 | 2026-12-22 07:07 | schedule | ✅ success | `aaa9a2d` docs: update README [skip ci] |
 | [#122](https://github.com/7sarus/arch-packages/actions/runs/50875254373) | 2026-12-21 19:06 | 2026-12-22 00:36 | schedule | ✅ success | `ee4e688` docs: update README [skip ci] |
@@ -73,7 +76,6 @@ Last 10 workflow runs:
 | [#118](https://github.com/7sarus/arch-packages/actions/runs/50662922182) | 2026-12-20 18:31 | 2026-12-21 00:01 | schedule | ✅ success | `35ebc2e` docs: update README [skip ci] |
 | [#117](https://github.com/7sarus/arch-packages/actions/runs/50630584035) | 2026-12-20 13:27 | 2026-12-20 18:57 | schedule | ✅ success | `d1db99b` docs: update README [skip ci] |
 | [#116](https://github.com/7sarus/arch-packages/actions/runs/50590727573) | 2026-12-20 06:28 | 2026-12-20 11:58 | schedule | ✅ success | `a06c43a` docs: update README [skip ci] |
-| [#115](https://github.com/7sarus/arch-packages/actions/runs/50562337453) | 2026-12-20 01:06 | 2026-12-20 06:36 | schedule | ✅ success | `ac84541` docs: update README [skip ci] |
 
 ## Package updates
 
