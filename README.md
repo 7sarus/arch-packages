@@ -66,6 +66,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#128](https://github.com/7sarus/arch-packages/actions/runs/51227570752) | 2026-12-23 02:32 | 2026-12-23 08:02 | schedule | ✅ success | `0dde4eb` docs: update README [skip ci] |
 | [#127](https://github.com/7sarus/arch-packages/actions/runs/51180647307) | 2026-12-22 22:07 | 2026-12-23 03:37 | schedule | ✅ success | `5017763` docs: update README [skip ci] |
 | [#126](https://github.com/7sarus/arch-packages/actions/runs/51114298147) | 2026-12-22 17:00 | 2026-12-22 22:30 | schedule | ✅ success | `a262ec7` docs: update README [skip ci] |
 | [#125](https://github.com/7sarus/arch-packages/actions/runs/51025745667) | 2026-12-22 09:54 | 2026-12-22 15:24 | push | ✅ success | `c00a975` feat: add claude-code and yay |
@@ -75,7 +76,6 @@ Last 10 workflow runs:
 | [#121](https://github.com/7sarus/arch-packages/actions/runs/50764860569) | 2026-12-21 09:03 | 2026-12-21 14:33 | schedule | ✅ success | `2ab2945` docs: update README [skip ci] |
 | [#120](https://github.com/7sarus/arch-packages/actions/runs/50712159978) | 2026-12-21 02:19 | 2026-12-21 07:49 | schedule | ✅ success | `b8130b4` docs: update README [skip ci] |
 | [#119](https://github.com/7sarus/arch-packages/actions/runs/50688355633) | 2026-12-20 22:32 | 2026-12-21 04:02 | schedule | ✅ success | `ff11d77` docs: update README [skip ci] |
-| [#118](https://github.com/7sarus/arch-packages/actions/runs/50662922182) | 2026-12-20 18:31 | 2026-12-21 00:01 | schedule | ✅ success | `35ebc2e` docs: update README [skip ci] |
 
 ## Package updates
 
