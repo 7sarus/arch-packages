@@ -101,7 +101,7 @@ jobs:
           else
             curl -fsSL --retry 3 -o "/work/new/$file" "$url"
             echo "${digest#sha256:}  /work/new/$file" | sha256sum -c
-            tar -xOf "/work/new/$file" .PKGINFO | grep -qx 'pkgname = apklayer'
+            tar -xOf "/work/new/$file" .PKGINFO | grep -x 'pkgname = apklayer'
             changed="${changed}${changed:+ }apklayer"
           fi
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
@@ -121,7 +121,7 @@ jobs:
             allowed=$(makepkg --printsrcinfo | awk -F' = ' '/^[[:space:]]*pkgname = / {print $2}')
             files=$(makepkg --packagelist)
             for f in $files; do
-              name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
+              name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2}')
               if grep -Fqx "$name" <<< "$allowed"; then
                 cp "$f" /work/new/
               elif [[ "$name" == "$pkg-debug" ]]; then
@@ -194,7 +194,7 @@ jobs:
           fi
           # Drop packages no longer vendored in this repo, including split package outputs
           for f in *.pkg.tar.zst; do
-            name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
+            name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2}')
             found=false
             for dir in "$GITHUB_WORKSPACE"/{aur,local}pkgbuilds/*/; do
               base=$(basename "$dir")
@@ -226,7 +226,7 @@ jobs:
             while read -r name; do
               found_file=false
               for f in *.pkg.tar.zst; do
-                pkgname=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
+                pkgname=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2}')
                 [[ "$pkgname" == "$name" ]] && found_file=true
               done
               [[ "$found_file" == true ]] || missing+=("$name (package file)")
