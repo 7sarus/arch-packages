@@ -25,6 +25,7 @@ in the `packages` release.
 | `mullvad-vpn-daemon-bin` | 2026.6-1 | [Mullvad VPN releases](https://github.com/mullvad/mullvadvpn-app/releases) | yochananmarqos | 2026-11-28 |
 | `nuvio-desktop-bin` | 0.1.38alpha-1 | [NuvioDesktop releases](https://github.com/NuvioMedia/NuvioDesktop/releases) | glorious-yellow | 2026-11-19 |
 | `pandoc-bin` | 3.15-1 | [https://pandoc.org](https://pandoc.org) | TBD | 2026-12-18 |
+| `puddletag` | 3.0.0-2 | [https://docs.puddletag.net/](https://docs.puddletag.net/) | Morgenstern | 2026-12-25 |
 | `rstudio-desktop-bin` | 2026.11.0.203-1 | [RStudio download](https://download1.rstudio.org/electron/jammy/amd64/) | cbrnr | 2026-11-13 |
 | `telegram-desktop-bin` | 7.4.6-1 | [tdesktop releases](https://github.com/telegramdesktop/tdesktop/releases) | debendraoli | 2026-11-24 |
 | `vectorcraft-bin` | 0.24.1-1 | [vectorcraft releases](https://github.com/storytold/vectorcraft/releases) | modinfo | 2026-11-12 |
@@ -66,6 +67,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#139](https://github.com/7sarus/arch-packages/actions/runs/51801806031) | 2026-12-25 14:54 | 2026-12-25 20:24 | push | ✅ success | `7cbf5bd` fix(ci): disable debug packages |
 | [#137](https://github.com/7sarus/arch-packages/actions/runs/51795074078) | 2026-12-25 13:59 | 2026-12-25 19:29 | schedule | ✅ success | `64ae878` docs: update README [skip ci] |
 | [#136](https://github.com/7sarus/arch-packages/actions/runs/51736397025) | 2026-12-25 06:11 | 2026-12-25 11:41 | schedule | ✅ success | `2b25259` docs: update README [skip ci] |
 | [#135](https://github.com/7sarus/arch-packages/actions/runs/51686320695) | 2026-12-24 23:35 | 2026-12-25 05:05 | schedule | ✅ success | `0a6cc00` docs: update README [skip ci] |
@@ -75,7 +77,6 @@ Last 10 workflow runs:
 | [#131](https://github.com/7sarus/arch-packages/actions/runs/51458625074) | 2026-12-23 23:05 | 2026-12-24 04:35 | schedule | ✅ success | `99174b4` docs: update README [skip ci] |
 | [#130](https://github.com/7sarus/arch-packages/actions/runs/51392927868) | 2026-12-23 17:29 | 2026-12-23 22:59 | schedule | ✅ success | `43e3a26` docs: update README [skip ci] |
 | [#129](https://github.com/7sarus/arch-packages/actions/runs/51305039559) | 2026-12-23 10:13 | 2026-12-23 15:43 | schedule | ✅ success | `a2cf561` docs: update README [skip ci] |
-| [#128](https://github.com/7sarus/arch-packages/actions/runs/51227570752) | 2026-12-23 02:32 | 2026-12-23 08:02 | schedule | ✅ success | `0dde4eb` docs: update README [skip ci] |
 
 ## Package updates
 
