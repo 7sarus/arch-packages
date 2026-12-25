@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'aurpkgbuilds/**'
+      - 'localpkgbuilds/**'
       - '.github/workflows/build.yml'
   schedule:
     # GitHub drops/delays scheduled runs under load; hourly attempts make a missed day very unlikely.
@@ -48,6 +49,8 @@ jobs:
 
       - name: Check AUR package versions
         id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           mkdir -p /work/aur
@@ -87,6 +90,20 @@ jobs:
             rm -rf "$aur/.git"
           done
           printf '%s' "$list" > /work/build-list
+          # apklayer releases ship their own Arch package; republish it as is.
+          read -r file digest url < <(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            https://api.github.com/repos/erfanoabdi/apklayer/releases/latest \
+            | jq -r 'first(.assets[] | select(.name | test("^apklayer-[0-9][^-]*-[0-9]+-x86_64[.]pkg[.]tar[.]zst$"))) | "\(.name) \(.digest) \(.browser_download_url)"') || true
+          if [[ -z "$file" ]]; then
+            echo "::warning::apklayer: latest release has no Arch package, skipped"
+          elif grep -Fqx "$file" /work/published-assets; then
+            echo "$file already published"
+          else
+            curl -fsSL --retry 3 -o "/work/new/$file" "$url"
+            echo "${digest#sha256:}  /work/new/$file" | sha256sum -c
+            tar -xOf "/work/new/$file" .PKGINFO | grep -qx 'pkgname = apklayer'
+            changed="${changed}${changed:+ }apklayer"
+          fi
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
           echo "will build: ${changed:-nothing}"
 
@@ -179,7 +196,7 @@ jobs:
           for f in *.pkg.tar.zst; do
             name=$(tar -xOf "$f" .PKGINFO | awk -F' = ' '/^pkgname/{print $2; exit}')
             found=false
-            for dir in "$GITHUB_WORKSPACE"/aurpkgbuilds/*/; do
+            for dir in "$GITHUB_WORKSPACE"/{aur,local}pkgbuilds/*/; do
               base=$(basename "$dir")
               if [[ "$base" == "$name" ]] || grep -q "^[[:space:]]*pkgname = $name$" "$dir/.SRCINFO" 2>/dev/null; then
                 found=true
@@ -188,7 +205,8 @@ jobs:
             done
             [[ "$found" == true ]] || rm -f "$f"
           done
-          repo-add -R arch-packages.db.tar.gz *.pkg.tar.zst
+          # Old versions stay in the release and sort by name (0.5.100 before 0.5.27), so never downgrade.
+          repo-add -R -p arch-packages.db.tar.gz *.pkg.tar.zst
           # repo-add leaves .db/.files as symlinks; publish real copies instead
           rm -f arch-packages.db arch-packages.files
           cp arch-packages.db.tar.gz arch-packages.db
@@ -204,7 +222,7 @@ jobs:
           db_names=$(find "$db_extract" -mindepth 2 -name desc -type f -exec awk '/^%NAME%/{getline; print; exit}' {} \;)
 
           missing=()
-          for info in "$GITHUB_WORKSPACE"/aurpkgbuilds/*/.SRCINFO; do
+          for info in "$GITHUB_WORKSPACE"/{aur,local}pkgbuilds/*/.SRCINFO; do
             while read -r name; do
               found_file=false
               for f in *.pkg.tar.zst; do
