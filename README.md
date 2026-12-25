@@ -10,6 +10,7 @@ in the `packages` release.
 | --- | --- | --- | --- | --- |
 | `ai-usagebar-bin` | 1.53.0-1 | [ai-usagebar releases](https://github.com/akitaonrails/ai-usagebar/releases) | akitaonrails | 2026-11-22 |
 | `anydesk-bin` | 8.1.1-2 | [https://anydesk.com](https://anydesk.com) | Nico | 2026-12-04 |
+| `apklayer` | 0.5.27-1 | [https://github.com/erfanoabdi/apklayer](https://github.com/erfanoabdi/apklayer) | TBD | 2026-12-25 |
 | `betterbird-bin` | 153.7.0esr-1 | [betterbird.eu downloads](https://www.betterbird.eu/downloads/) | Posi | 2026-11-11 |
 | `claude-code` | 2.1.355-1 | [https://github.com/anthropics/claude-code](https://github.com/anthropics/claude-code) | Christopher Cooper | 2026-12-22 |
 | `equibop-bin` | 3.3.6-1 | [https://github.com/Equicord/Equibop](https://github.com/Equicord/Equibop) | creations | 2026-12-06 |
@@ -67,6 +68,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#141](https://github.com/7sarus/arch-packages/actions/runs/51804298723) | 2026-12-25 15:11 | 2026-12-25 20:41 | push | ✅ success | `9613a2a` fix(ci): avoid broken pipe when reading package names |
 | [#139](https://github.com/7sarus/arch-packages/actions/runs/51801806031) | 2026-12-25 14:54 | 2026-12-25 20:24 | push | ✅ success | `7cbf5bd` fix(ci): disable debug packages |
 | [#137](https://github.com/7sarus/arch-packages/actions/runs/51795074078) | 2026-12-25 13:59 | 2026-12-25 19:29 | schedule | ✅ success | `64ae878` docs: update README [skip ci] |
 | [#136](https://github.com/7sarus/arch-packages/actions/runs/51736397025) | 2026-12-25 06:11 | 2026-12-25 11:41 | schedule | ✅ success | `2b25259` docs: update README [skip ci] |
@@ -76,7 +78,6 @@ Last 10 workflow runs:
 | [#132](https://github.com/7sarus/arch-packages/actions/runs/51499002195) | 2026-12-24 03:26 | 2026-12-24 08:56 | schedule | ✅ success | `dea0cf6` docs: update README [skip ci] |
 | [#131](https://github.com/7sarus/arch-packages/actions/runs/51458625074) | 2026-12-23 23:05 | 2026-12-24 04:35 | schedule | ✅ success | `99174b4` docs: update README [skip ci] |
 | [#130](https://github.com/7sarus/arch-packages/actions/runs/51392927868) | 2026-12-23 17:29 | 2026-12-23 22:59 | schedule | ✅ success | `43e3a26` docs: update README [skip ci] |
-| [#129](https://github.com/7sarus/arch-packages/actions/runs/51305039559) | 2026-12-23 10:13 | 2026-12-23 15:43 | schedule | ✅ success | `a2cf561` docs: update README [skip ci] |
 
 ## Package updates
 
