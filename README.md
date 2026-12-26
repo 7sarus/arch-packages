@@ -19,6 +19,8 @@ in the `packages` release.
 | `ghost-downloader-bin` | 4.6.1-1 | [Ghost Downloader releases](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases) | zxp19821005 | 2026-11-27 |
 | `gnome-network-displays` | 0.99.0-2 | [https://gitlab.gnome.org/GNOME/gnome-network-displays](https://gitlab.gnome.org/GNOME/gnome-network-displays) | Mark Wagie | 2026-12-15 |
 | `helium-browser-bin` | 0.22.2.1-1 | [helium-linux releases](https://github.com/imputnet/helium-linux/releases) | playleft | 2026-11-21 |
+| `linux-7sarus` | 7.3.8.zen1-1 | [https://github.com/7sarus/zen-custom](https://github.com/7sarus/zen-custom) | TBD | 2026-12-26 |
+| `linux-7sarus-headers` | 7.3.8.zen1-1 | [https://github.com/7sarus/zen-custom](https://github.com/7sarus/zen-custom) | TBD | 2026-12-26 |
 | `localsend-bin` | 1.19.0-2 | [localsend releases](https://github.com/localsend/localsend/releases) | noureddinex | 2026-11-25 |
 | `morphe-desktop` | 2.3.0-1 | [morphe-desktop releases](https://github.com/MorpheApp/morphe-desktop/releases) | lapsus | 2026-11-21 |
 | `mprisence-bin` | v1.10.0-1 | [https://github.com/lazykern/mprisence](https://github.com/lazykern/mprisence) | Phusit Somboonyingsuk | 2026-12-15 |
@@ -68,6 +70,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#145](https://github.com/7sarus/arch-packages/actions/runs/51928099871) | 2026-12-26 09:34 | 2026-12-26 15:04 | push | ✅ success | `031652f` feat: add linux-7sarus from zen-custom build artifacts |
 | [#144](https://github.com/7sarus/arch-packages/actions/runs/51905841310) | 2026-12-26 06:02 | 2026-12-26 11:32 | schedule | ✅ success | `031fa9e` docs: update README [skip ci] |
 | [#143](https://github.com/7sarus/arch-packages/actions/runs/51867764423) | 2026-12-26 00:08 | 2026-12-26 05:38 | schedule | ✅ success | `192da3a` docs: update README [skip ci] |
 | [#142](https://github.com/7sarus/arch-packages/actions/runs/51839172281) | 2026-12-25 20:02 | 2026-12-26 01:32 | schedule | ✅ success | `b533011` docs: update README [skip ci] |
@@ -77,7 +80,6 @@ Last 10 workflow runs:
 | [#136](https://github.com/7sarus/arch-packages/actions/runs/51736397025) | 2026-12-25 06:11 | 2026-12-25 11:41 | schedule | ✅ success | `2b25259` docs: update README [skip ci] |
 | [#135](https://github.com/7sarus/arch-packages/actions/runs/51686320695) | 2026-12-24 23:35 | 2026-12-25 05:05 | schedule | ✅ success | `0a6cc00` docs: update README [skip ci] |
 | [#134](https://github.com/7sarus/arch-packages/actions/runs/51646508846) | 2026-12-24 18:52 | 2026-12-25 00:22 | schedule | ✅ success | `c0cde2b` docs: update README [skip ci] |
-| [#133](https://github.com/7sarus/arch-packages/actions/runs/51575683705) | 2026-12-24 11:39 | 2026-12-24 17:09 | schedule | ✅ success | `bd5f6f7` docs: update README [skip ci] |
 
 ## Package updates
 
