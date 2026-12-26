@@ -1,0 +1,11 @@
+pkgbase = linux-7sarus
+	pkgdesc = Linux ZEN (custom: Acer battery WMI + NVIDIA open)
+	pkgver = 7.3.8.zen1
+	pkgrel = 1
+	url = https://github.com/7sarus/zen-custom
+	arch = x86_64
+	license = GPL-2.0-only
+
+pkgname = linux-7sarus
+
+pkgname = linux-7sarus-headers

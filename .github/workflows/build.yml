@@ -104,6 +104,26 @@ jobs:
             tar -xOf "/work/new/$file" .PKGINFO | grep -x 'pkgname = apklayer'
             changed="${changed}${changed:+ }apklayer"
           fi
+          # zen-custom has no releases; republish kernel and headers from its newest main build (docs are left out).
+          url=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            'https://api.github.com/repos/7sarus/zen-custom/actions/artifacts?name=linux-7sarus' \
+            | jq -r '[.artifacts[] | select((.expired | not) and .workflow_run.head_branch == "main" and .workflow_run.head_repository_id == .workflow_run.repository_id)] | max_by(.created_at) | .archive_download_url // empty')
+          if [[ -z "$url" ]]; then
+            echo "::warning::linux-7sarus: no unexpired build artifact, skipped"
+          else
+            mkdir -p /work/zen
+            curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -o /work/zen.zip "$url"
+            bsdtar -xf /work/zen.zip -C /work/zen
+            for f in /work/zen/linux-7sarus-[0-9]*.pkg.tar.zst /work/zen/linux-7sarus-headers-[0-9]*.pkg.tar.zst; do
+              if grep -Fqx "${f##*/}" /work/published-assets; then
+                echo "${f##*/} already published"
+              else
+                mv "$f" /work/new/
+                changed="${changed}${changed:+ }$(basename "$f" .pkg.tar.zst)"
+              fi
+            done
+            rm -rf /work/zen /work/zen.zip
+          fi
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
           echo "will build: ${changed:-nothing}"
 
