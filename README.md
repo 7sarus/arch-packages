@@ -70,6 +70,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#148](https://github.com/7sarus/arch-packages/actions/runs/52013940852) | 2026-12-26 21:59 | 2026-12-27 03:29 | schedule | ✅ success | `d5ff72b` docs: update README [skip ci] |
 | [#147](https://github.com/7sarus/arch-packages/actions/runs/51987180698) | 2026-12-26 18:18 | 2026-12-26 23:48 | schedule | ✅ success | `bfb319f` docs: update README [skip ci] |
 | [#146](https://github.com/7sarus/arch-packages/actions/runs/51952073724) | 2026-12-26 13:21 | 2026-12-26 18:51 | schedule | ✅ success | `463b160` docs: update README [skip ci] |
 | [#145](https://github.com/7sarus/arch-packages/actions/runs/51928099871) | 2026-12-26 09:34 | 2026-12-26 15:04 | push | ✅ success | `031652f` feat: add linux-7sarus from zen-custom build artifacts |
@@ -79,7 +80,6 @@ Last 10 workflow runs:
 | [#141](https://github.com/7sarus/arch-packages/actions/runs/51804298723) | 2026-12-25 15:11 | 2026-12-25 20:41 | push | ✅ success | `9613a2a` fix(ci): avoid broken pipe when reading package names |
 | [#139](https://github.com/7sarus/arch-packages/actions/runs/51801806031) | 2026-12-25 14:54 | 2026-12-25 20:24 | push | ✅ success | `7cbf5bd` fix(ci): disable debug packages |
 | [#137](https://github.com/7sarus/arch-packages/actions/runs/51795074078) | 2026-12-25 13:59 | 2026-12-25 19:29 | schedule | ✅ success | `64ae878` docs: update README [skip ci] |
-| [#136](https://github.com/7sarus/arch-packages/actions/runs/51736397025) | 2026-12-25 06:11 | 2026-12-25 11:41 | schedule | ✅ success | `2b25259` docs: update README [skip ci] |
 
 ## Package updates
 
