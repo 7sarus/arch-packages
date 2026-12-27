@@ -70,6 +70,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#151](https://github.com/7sarus/arch-packages/actions/runs/52135722168) | 2026-12-27 16:21 | 2026-12-27 21:51 | schedule | ✅ success | `efc9f2f` docs: update README [skip ci] |
 | [#150](https://github.com/7sarus/arch-packages/actions/runs/52083958850) | 2026-12-27 09:04 | 2026-12-27 14:34 | schedule | ✅ success | `9ab56b6` docs: update README [skip ci] |
 | [#149](https://github.com/7sarus/arch-packages/actions/runs/52038297041) | 2026-12-27 01:43 | 2026-12-27 07:13 | schedule | ✅ success | `a34a019` docs: update README [skip ci] |
 | [#148](https://github.com/7sarus/arch-packages/actions/runs/52013940852) | 2026-12-26 21:59 | 2026-12-27 03:29 | schedule | ✅ success | `d5ff72b` docs: update README [skip ci] |
@@ -79,7 +80,6 @@ Last 10 workflow runs:
 | [#144](https://github.com/7sarus/arch-packages/actions/runs/51905841310) | 2026-12-26 06:02 | 2026-12-26 11:32 | schedule | ✅ success | `031fa9e` docs: update README [skip ci] |
 | [#143](https://github.com/7sarus/arch-packages/actions/runs/51867764423) | 2026-12-26 00:08 | 2026-12-26 05:38 | schedule | ✅ success | `192da3a` docs: update README [skip ci] |
 | [#142](https://github.com/7sarus/arch-packages/actions/runs/51839172281) | 2026-12-25 20:02 | 2026-12-26 01:32 | schedule | ✅ success | `b533011` docs: update README [skip ci] |
-| [#141](https://github.com/7sarus/arch-packages/actions/runs/51804298723) | 2026-12-25 15:11 | 2026-12-25 20:41 | push | ✅ success | `9613a2a` fix(ci): avoid broken pipe when reading package names |
 
 ## Package updates
 
