@@ -70,6 +70,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#154](https://github.com/7sarus/arch-packages/actions/runs/52253898003) | 2026-12-28 08:17 | 2026-12-28 13:47 | schedule | ✅ success | `8374752` docs: update README [skip ci] |
 | [#153](https://github.com/7sarus/arch-packages/actions/runs/52199898225) | 2026-12-28 01:19 | 2026-12-28 06:49 | schedule | ✅ success | `e10323b` docs: update README [skip ci] |
 | [#152](https://github.com/7sarus/arch-packages/actions/runs/52168488313) | 2026-12-27 20:49 | 2026-12-28 02:19 | schedule | ✅ success | `3543f9b` docs: update README [skip ci] |
 | [#151](https://github.com/7sarus/arch-packages/actions/runs/52135722168) | 2026-12-27 16:21 | 2026-12-27 21:51 | schedule | ✅ success | `efc9f2f` docs: update README [skip ci] |
@@ -79,7 +80,6 @@ Last 10 workflow runs:
 | [#147](https://github.com/7sarus/arch-packages/actions/runs/51987180698) | 2026-12-26 18:18 | 2026-12-26 23:48 | schedule | ✅ success | `bfb319f` docs: update README [skip ci] |
 | [#146](https://github.com/7sarus/arch-packages/actions/runs/51952073724) | 2026-12-26 13:21 | 2026-12-26 18:51 | schedule | ✅ success | `463b160` docs: update README [skip ci] |
 | [#145](https://github.com/7sarus/arch-packages/actions/runs/51928099871) | 2026-12-26 09:34 | 2026-12-26 15:04 | push | ✅ success | `031652f` feat: add linux-7sarus from zen-custom build artifacts |
-| [#144](https://github.com/7sarus/arch-packages/actions/runs/51905841310) | 2026-12-26 06:02 | 2026-12-26 11:32 | schedule | ✅ success | `031fa9e` docs: update README [skip ci] |
 
 ## Package updates
 
