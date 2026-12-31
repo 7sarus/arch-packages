@@ -70,6 +70,7 @@ Last 10 workflow runs:
 
 | Run | Date/time (UTC) | Date/time (IST) | Trigger | Result | Commit |
 | --- | --- | --- | --- | --- | --- |
+| [#164](https://github.com/7sarus/arch-packages/actions/runs/52952287033) | 2026-12-31 11:08 | 2026-12-31 16:38 | schedule | ✅ success | `bde5310` docs: update README [skip ci] |
 | [#163](https://github.com/7sarus/arch-packages/actions/runs/52888512843) | 2026-12-31 02:56 | 2026-12-31 08:26 | schedule | ✅ success | `a87e837` docs: update README [skip ci] |
 | [#162](https://github.com/7sarus/arch-packages/actions/runs/52849696931) | 2026-12-30 22:21 | 2026-12-31 03:51 | schedule | ✅ success | `7ed8917` docs: update README [skip ci] |
 | [#161](https://github.com/7sarus/arch-packages/actions/runs/52788018481) | 2026-12-30 16:17 | 2026-12-30 21:47 | schedule | ✅ success | `2b39a0e` docs: update README [skip ci] |
@@ -79,7 +80,6 @@ Last 10 workflow runs:
 | [#157](https://github.com/7sarus/arch-packages/actions/runs/52506382086) | 2026-12-29 11:10 | 2026-12-29 16:40 | schedule | ✅ success | `1f35162` docs: update README [skip ci] |
 | [#156](https://github.com/7sarus/arch-packages/actions/runs/52432881947) | 2026-12-29 02:35 | 2026-12-29 08:05 | schedule | ✅ success | `15bcc65` docs: update README [skip ci] |
 | [#155](https://github.com/7sarus/arch-packages/actions/runs/52364345841) | 2026-12-28 19:17 | 2026-12-29 00:47 | schedule | ✅ success | `239b3db` docs: update README [skip ci] |
-| [#154](https://github.com/7sarus/arch-packages/actions/runs/52253898003) | 2026-12-28 08:17 | 2026-12-28 13:47 | schedule | ✅ success | `8374752` docs: update README [skip ci] |
 
 ## Package updates
 
